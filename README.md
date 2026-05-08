@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Andrew
 
-<!--
-**20at20/20at20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a VC investor and operator based in Paris. I use coding and AI tools to build small products, automate workflows, and test ideas faster.
 
-Here are some ideas to get you started:
+I'm not a full-time engineer, but I enjoy building practical tools around:
+- startup sourcing
+- VC workflows
+- market research
+- automation
+- AI agents
+- productivity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### Telegram VC Fund Bot
+A Telegram-based tool for VC workflow automation and startup tracking.
+
+### RV Deals Screener
+A small tool to screen and organize investment opportunities.
+
+### Mindblooming Conversations
+Experiment around conversations, reflection, and personal productivity.
